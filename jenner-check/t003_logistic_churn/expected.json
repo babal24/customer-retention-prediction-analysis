@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-17T11:03:30.918133Z",
+  "_captured_run_id": "r_916b822e9aaf493fb0b53446f3430938",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Telco_Training (100 rows, 30 columns).",
+    "NOTE: PROC LOGISTIC data=Telco_Training",
+    "NOTE: Using Python statsmodels.api.Logit version 0.14.6",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

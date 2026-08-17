@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_logistic_churn",
+  "source_file": "Load Data.sas",
+  "source_blob_sha": "ab73df85bf4f5c166215a6e0d00d9882a4fbee2d",
+  "source_commit": "dd0ad11b4bf155c554efcbfe491fef12a3ed0f7c",
+  "notes": "100 rows of the churn training DATA step from Load Data.sas (same datalines source as t001, larger sample), with a PROC LOGISTIC churn model added over the continuous predictors (income, mou, revenue, custcare, overage) -- the prediction step the repo's own description says the project is about."
+}

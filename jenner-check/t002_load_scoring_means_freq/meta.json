@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_load_scoring_means_freq",
+  "source_file": "Load Scoring Data.sas",
+  "source_blob_sha": "211e70ad74ef0e2d4e60bad0cdb4511a8e981fda",
+  "source_commit": "dd0ad11b4bf155c554efcbfe491fef12a3ed0f7c",
+  "notes": "First 30 rows of the churn scoring DATA step from Load Scoring Data.sas (same column layout as the training set minus the churn target), truncated from the original 1900+ row datalines block. Followed by PROC MEANS and PROC FREQ over the scoring predictors."
+}

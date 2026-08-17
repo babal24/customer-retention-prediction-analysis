@@ -1,0 +1,20 @@
+NOTE: Option OBS changed to 200.
+NOTE: DATA Telco_Training
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote Telco_Training (100 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CORR data=Telco_Training
+
+NOTE: PROC SORT data=Telco_Training
+
+NOTE: Read 100 rows from Telco_Training.
+NOTE: Wrote Telco_sorted (100 rows, 30 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=Telco_sorted
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables

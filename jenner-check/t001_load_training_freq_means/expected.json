@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T11:03:30.917700Z",
+  "_captured_run_id": "r_e51eff5d3ff043e6ae2bc6e8b1bb8c62",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Telco_Training (30 rows, 30 columns).",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
