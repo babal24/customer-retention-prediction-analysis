@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_corr_sort_print",
+  "source_file": "Load Data.sas",
+  "source_blob_sha": "ab73df85bf4f5c166215a6e0d00d9882a4fbee2d",
+  "source_commit": "dd0ad11b4bf155c554efcbfe491fef12a3ed0f7c",
+  "notes": "Same 100-row Load Data.sas sample as t003, exercised with PROC CORR (income/mou/revenue/custcare/overage/churn correlations), PROC SORT by descending revenue, and PROC PRINT of the top 10 highest-revenue customers."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_load_training_freq_means",
+  "source_file": "Load Data.sas",
+  "source_blob_sha": "ab73df85bf4f5c166215a6e0d00d9882a4fbee2d",
+  "source_commit": "dd0ad11b4bf155c554efcbfe491fef12a3ed0f7c",
+  "notes": "First 30 rows of the churn training DATA step from Load Data.sas, unmodified except truncating the 8000-row datalines block to a 30-row sample. Followed by PROC FREQ (churn/credit/marry/regionType/occupation) and PROC MEANS (income/mou/revenue/custcare) to exercise the loaded dataset."
+}
